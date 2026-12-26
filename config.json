@@ -13,13 +13,13 @@
     }
   },
   "ads": {
-    "enabled": false,
+    "enabled": true,
     "banners": {
-      "news": { "type": "html", "height": 90, "html": "" },
-      "video": { "type": "html", "height": 90, "html": "" },
-      "music": { "type": "html", "height": 90, "html": "" },
-      "browse": { "type": "html", "height": 90, "html": "" }
+      "news": { "type": "admob", "adUnitId": "ca-app-pub-3728027694612795/2350398259", "position": "bottom", "height": 50 },
+      "video": { "type": "off" },
+      "music": { "type": "off" },
+      "browse": { "type": "off" }
     },
-    "interstitial": { "type": "html", "height": 400, "html": "", "everyNVideos": 5, "minGapMinutes": 10 }
+    "interstitial": { "type": "off" }
   }
 }
