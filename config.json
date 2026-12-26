@@ -15,7 +15,7 @@
   "ads": {
     "enabled": true,
     "banners": {
-      "news": { "type": "admob", "adUnitId": "ca-app-pub-3728027694612795/2350398259", "position": "bottom", "height": 50 },
+      "news": { "type": "admob", "adUnitId": "ca-app-pub-3940256099942544/6300978111", "position": "bottom", "height": 50 },
       "video": { "type": "off" },
       "music": { "type": "off" },
       "browse": { "type": "off" }
