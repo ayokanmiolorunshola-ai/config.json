@@ -4,7 +4,7 @@
     "categories": {
       "top": { "enabled": true, "feedUrl": "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en" },
       "world": { "enabled": true, "feedUrl": "https://news.google.com/rss/search?q=world+news&hl=en-US&gl=US&ceid=US:en" },
-      "tech": { "enabled": false, "feedUrl": "https://news.google.com/rss/search?q=technology+news+when:2d&hl=en-US&gl=US&ceid=US:en" },
+      "tech": { "enabled": true, "feedUrl": "https://news.google.com/rss/search?q=technology+news+when:2d&hl=en-US&gl=US&ceid=US:en" },
       "sports": { "enabled": true, "feedUrl": "https://news.google.com/rss/search?q=sports+news&hl=en-US&gl=US&ceid=US:en" },
       "entertainment": { "enabled": true, "feedUrl": "https://news.google.com/rss/search?q=entertainment+news&hl=en-US&gl=US&ceid=US:en" },
       "business": { "enabled": true, "feedUrl": "https://news.google.com/rss/search?q=business+news&hl=en-US&gl=US&ceid=US:en" },
@@ -14,8 +14,14 @@
   },
   "ads": {
     "enabled": true,
+    "appId": "ca-app-pub-3728027694612795~1634056262",
     "banners": {
-      "news": { "type": "admob", "adUnitId": "ca-app-pub-3940256099942544/6300978111", "position": "bottom", "height": 50 },
+      "news": {
+        "type": "admob",
+        "position": "bottom",
+        "height": 50,
+        "adUnitId": "ca-app-pub-3728027694612795/2350398259"
+      },
       "video": { "type": "off" },
       "music": { "type": "off" },
       "browse": { "type": "off" }
