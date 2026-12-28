@@ -13,7 +13,7 @@
     }
   },
   "ads": {
-    "enabled": true,
+    "enabled": false,
     "appId": "ca-app-pub-3728027694612795~1634056262",
     "banners": {
       "news": {
